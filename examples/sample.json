@@ -1,0 +1,1 @@
+{"records": [{"id": 1, "trace_id": "abc", "items": [{"sku": "A", "qty": 2}], "payment": {"refund_cents": 500}}, {"id": 2, "trace_id": 42, "items": [{"sku": "B", "qty": 1}, {"sku": "C", "qty": 3}], "payment": {"refund_cents": null}}, {"id": 3, "trace_id": null, "items": [], "payment": {}}]}
